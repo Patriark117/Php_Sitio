@@ -1,0 +1,3 @@
+# Ignore config with real credentials
+config.php
+/.env
